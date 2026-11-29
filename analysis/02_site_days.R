@@ -148,7 +148,7 @@ saveRDS(SD, paste0(INT_DIR, "site_days.rds"))
 # ===========================================================================
 fwrite(SD$S4[, .(site, day, housing_grade, w, pm25_cs, pm10_cs, temp, pm25_raw_cs)], paste0(OUT_DIR, "figdata_site_days.csv"))
 fwrite(SD$S5[, .(site, day, housing_grade, w, hours, pm25_cs, pm25_lin, pm25_raw, temp)], paste0(OUT_DIR, "figdata_site_days_time_matched.csv"))
-fwrite(sites[, .(svi_q25 = quantile(svi, 0.25), svi_q75 = quantile(svi, 0.75))], paste0(OUT_DIR, "figdata_svi_iqr.csv"))   # Fig. 3 contrast across the SVI interquartile range
+fwrite(sites[, .(svi_q25 = quantile(svi, 0.25), svi_q75 = quantile(svi, 0.75))], paste0(OUT_DIR, "figdata_svi_iqr.csv"))   # Fig. 5 contrast across the SVI interquartile range
 # 6. SENSOR QC DIAGNOSTICS (SUPPLEMENTARY FIGURE 6)
 # ===========================================================================
 # Raw channel readings at Site 3 against the neighboring Site 6, and each site's mean same-hour

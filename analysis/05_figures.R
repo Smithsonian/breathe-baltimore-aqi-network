@@ -26,7 +26,7 @@ start_limit <- as.Date("2024-12-01"); end_limit <- as.Date("2026-04-01")
 site_lev <- paste0("Site ", 1:15)
 mlab <- function(b) { b <- as.Date(b); ifelse(month(b) == 1 | b == min(b, na.rm = TRUE), paste0(month.abb[month(b)], "\n", year(b)), month.abb[month(b)]) }
 
-# 2. FIGURE 3: SVI ASSOCIATIONS ACROSS THE OBSERVED SVI INTERQUARTILE RANGE
+# 2. FIGURE 5: SVI ASSOCIATIONS ACROSS THE OBSERVED SVI INTERQUARTILE RANGE
 # ===========================================================================
 IQ <- unlist(fread(paste0(OUT_DIR, "figdata_svi_iqr.csv"))); K_IQR <- as.numeric(diff(IQ)) / 10   # per-10-point estimates x 6.68
 mns <- function(x) sub("^-", "\u2212", as.character(x))
@@ -66,8 +66,8 @@ fig3_pair <- function(y, lab_m, lab_s) {
   list(pm, ps) }
 a <- fig3_pair("pm25", expression(bold("(a) PM"["2.5"]*", monthly")), expression(bold("(b) PM"["2.5"]*", seasonal")))
 b <- fig3_pair("pm10", expression(bold("(c) PM"["10"]*", monthly")), expression(bold("(d) PM"["10"]*", seasonal")))
-save2(wrap_plots(a[[1]], a[[2]], b[[1]], b[[2]], ncol = 2, widths = c(2.5, 1.3)), "Fig3_svi_temporal", 12, 8.2, FIG_MAIN)
-# 3. FIGURES 4 AND 5: HOLC DISTRIBUTIONS AND SEASONAL TEMPERATURE DIFFERENCES
+save2(wrap_plots(a[[1]], a[[2]], b[[1]], b[[2]], ncol = 2, widths = c(2.5, 1.3)), "Fig5_svi_temporal", 12, 8.2, FIG_MAIN)
+# 3. FIGURES 3 AND 4: HOLC SEASONAL TEMPERATURE DIFFERENCES AND DISTRIBUTIONS
 # ===========================================================================
 holc_density <- function(y, xlab, xlim, brk, bounded = TRUE, strip = TRUE) {
   d <- copy(D4)[, val := get(y)][is.finite(val)]; d[, housing_grade_label := factor(glab[as.character(housing_grade)], levels = glev)]
@@ -92,7 +92,7 @@ holc_density <- function(y, xlab, xlim, brk, bounded = TRUE, strip = TRUE) {
 f4a <- holc_density("pm25_cs", expression("Daily Mean PM"["2.5"] ~ "("*mu*"g/m"^3*")"), c(0, 20), seq(0, 20, 5)) + ggtitle(expression(bold("(a) PM"["2.5"])))
 f4b <- holc_density("pm10_cs", expression("Daily Mean PM"["10"] ~ "("*mu*"g/m"^3*")"), c(0, 60), seq(0, 60, 15)) + ggtitle(expression(bold("(b) PM"["10"])))
 save2(f4a | f4b, "Fig4_holc_pm", 10, 6.6, FIG_MAIN)
-# Figure 5: (a) distributions; (b) all seasonal adjusted differences with complete CIs; (c) magnified view of (b)
+# Figure 3: (a) distributions; (b) all seasonal adjusted differences with complete CIs; (c) magnified view of (b)
 f5a <- holc_density("temp", "Daily Mean Air Temperature (°C)", c(-10, 35), seq(-10, 30, 10), bounded = FALSE) + ggtitle("(a) Distributions")
 hs <- P[analysis == "HOLC" & outcome == "temp" & period_type == "season" & grepl("vs Not Graded$", term)]
 hs[, housing_grade_label := factor(glab[sub(" vs.*", "", term)], levels = glev)]
@@ -113,7 +113,7 @@ seas_plot <- function(YL, title, arrows, lab) { d <- copy(hs)[, `:=`(lo_c = pmax
 YF <- range(c(hs$lo, hs$hi)) * 1.04
 f5b <- seas_plot(YF, "(b) Seasonal adjusted differences", FALSE, FALSE)
 f5c <- seas_plot(c(-3, 4), "(c) Magnified view", TRUE, TRUE) + theme(legend.position = "none")
-save2(f5a + (f5b / f5c) + plot_layout(widths = c(1, 1.4)), "Fig5_holc_temperature", 11, 8.2, FIG_MAIN)
+save2(f5a + (f5b / f5c) + plot_layout(widths = c(1, 1.4)), "Fig3_holc_temperature", 11, 8.2, FIG_MAIN)
 # 4. SUPPLEMENTARY FIGURES
 # ===========================================================================
 qtheme <- theme_classic(base_size = 14) + theme(axis.text = element_text(size = 11.5, color = "grey15"), axis.title = element_text(size = 12.5, color = "grey10"),

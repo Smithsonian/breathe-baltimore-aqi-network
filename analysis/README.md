@@ -24,9 +24,9 @@ PM2.5 is calibrated with the Random Forest (primary); linear calibration and unc
 | Manuscript item | Source |
 |---|---|
 | Fig. 1 (site map), Fig. 2 (photo) | unchanged; `code/social_vulnerability_map.R` |
-| Fig. 3 (SVI associations by month and season) | `05_figures.R` ← `model_periods.csv`, `figdata_svi_iqr.csv` |
+| Fig. 3 (HOLC temperature and seasonal differences) | `05_figures.R` ← `figdata_site_days.csv`, `model_periods.csv` |
 | Fig. 4 (HOLC distributions, PM2.5 and PM10) | `05_figures.R` ← `figdata_site_days.csv` |
-| Fig. 5 (HOLC temperature and seasonal differences) | `05_figures.R` ← `figdata_site_days.csv`, `model_periods.csv` |
+| Fig. 5 (SVI associations by month and season) | `05_figures.R` ← `model_periods.csv`, `figdata_svi_iqr.csv` |
 | Supp. Fig. 1 (calibration validation) | `05_figures.R` ← `figdata_calibration_validation_hours.csv`, `figdata_site_days_time_matched.csv` |
 | Supp. Fig. 2 (daily concentrations) | `05_figures.R` ← `figdata_site_days.csv`, `figdata_colocation_windows.csv` |
 | Supp. Fig. 3 (site map) | unchanged; `code/bmore_paper_analysis_share.Rmd` |
