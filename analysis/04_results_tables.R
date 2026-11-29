@@ -132,3 +132,17 @@ ds <- dd[, .(n = .N, m25 = mean(c25), m10 = mean(c10, na.rm = TRUE)), by = day]
 fwrite(ds[, .(days_with_data = .N, median_sites = median(n), days_1site = sum(n == 1), mean25 = mean(m25), mean10 = mean(m10, na.rm = TRUE))],
        paste0(OUT_DIR, "daily_concentration_timeline_summary.csv"))
 print(RES[tier == "Primary", .(outcome, predictor, estimate = signif(estimate, 3), lo = signif(lo, 3), hi = signif(hi, 3), stat, df, p = signif(p, 3), p_adj = signif(p_adj, 3))])
+
+# 7. POPULATION DENSITY AND HOLC GRADE DIAGNOSTICS (SECTION S5)
+# ===========================================================================
+# Uses the FEMA NRI density (people per km2) that enters every final model, on the
+# time-matched temperature site-days used for inference.
+dg <- prep(DF, "temp")
+lm_d <- lm(y ~ grade + dens_nri_k, dg)
+gv <- car::vif(lm_d); A <- stage_a_holc(dg); e <- merge(A$eff, sites, by = "site", sort = FALSE)
+d_vs_ng <- function(f) coef(rma.mv(yi = alpha, V = A$V, mods = f, random = ~ 1 | site, data = e, test = "t", dfs = "contain"))["gradeD"]
+fwrite(data.table(dg[, .(mean_density_km2 = mean(dens_nri)), by = grade][order(grade)],
+                  r2_grade_density = summary(lm(dens_nri ~ grade, dg))$r.squared,
+                  scaled_gvif_grade = gv["grade", "GVIF^(1/(2*Df))"],
+                  temp_D_vs_NG_adjusted = d_vs_ng(~ grade + dens_nri_k), temp_D_vs_NG_unadjusted = d_vs_ng(~ grade),
+                  site_days = nrow(dg)), paste0(OUT_DIR, "diagnostics_density_grade.csv"))
