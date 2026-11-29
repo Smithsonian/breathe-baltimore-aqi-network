@@ -1,0 +1,6 @@
+model,sites,parameters,rank,full_rank,residual_df,tau2,site14_leverage,max_leverage_other,site_days,dates
+pm25 SVI: svi + density + zoning (4 distinct categories),15,6,6,TRUE,9,0.318170239263463,1,0.808428378197477,2303,427
+pm25 HOLC: grade + density,15,5,5,TRUE,10,0.129368276158851,0.262170369614862,0.662295307102647,2303,427
+pm10 SVI: svi + density + zoning (4 distinct categories),15,6,6,TRUE,9,7.45434687086443,1,0.812883423383409,2303,427
+pm10 HOLC: grade + density,15,5,5,TRUE,10,6.0351517495112,0.278955464212165,0.663179856677007,2303,427
+temp HOLC: grade + density,15,5,5,TRUE,10,0.384285096939914,0.312238943032883,0.662508585264449,2319,427

@@ -1,0 +1,31 @@
+period,analysis,sites,site_days
+2024-12,PM2.5 (final QC),5,73
+2025-01,PM2.5 (final QC),4,98
+2025-02,PM2.5 (final QC),7,107
+2025-03,PM2.5 (final QC),10,178
+2025-04,PM2.5 (final QC),12,215
+2025-05,PM2.5 (final QC),14,275
+2025-06,PM2.5 (final QC),15,251
+2025-07,PM2.5 (final QC),13,213
+2025-08,PM2.5 (final QC),13,239
+2025-09,PM2.5 (final QC),12,175
+2025-10,PM2.5 (final QC),9,164
+2025-11,PM2.5 (final QC),8,90
+2025-12,PM2.5 (final QC),9,28
+2026-01,PM2.5 (final QC),7,39
+2026-02,PM2.5 (final QC),5,97
+2026-03,PM2.5 (final QC),4,63
+Fall 2025,PM2.5 (final QC),13,429
+Overall,PM2.5 (final QC),15,2305
+Spring 2025,PM2.5 (final QC),14,668
+Spring 2026,PM2.5 (final QC),4,63
+Summer 2025,PM2.5 (final QC),15,703
+Winter 2024-25,PM2.5 (final QC),8,278
+Winter 2025-26,PM2.5 (final QC),12,164
+Fall 2025,Temperature,13,435
+Overall,Temperature,15,2319
+Spring 2025,Temperature,14,668
+Spring 2026,Temperature,4,64
+Summer 2025,Temperature,15,710
+Winter 2024-25,Temperature,8,278
+Winter 2025-26,Temperature,12,164
