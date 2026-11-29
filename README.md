@@ -32,7 +32,7 @@ code/
   vaisala_arduino_comparison_share.Rmd  # Two-stage sensor calibration pipeline
                                          # (Random Forest + site-specific OLS correction
                                          # against co-located Vaisala reference monitors)
-  social_vulnerability_map.R            # Figure 5: social vulnerability + HOLC map of Baltimore
+  social_vulnerability_map.R            # Figure 1: social vulnerability + HOLC map of Baltimore
 
 arduino/
   MainAQLSP_09262024/     # Firmware for deployed sensor units (PM, temp/humidity, CO2,
