@@ -135,14 +135,17 @@ print(RES[tier == "Primary", .(outcome, predictor, estimate = signif(estimate, 3
 
 # 7. POPULATION DENSITY AND HOLC GRADE DIAGNOSTICS (SECTION S5)
 # ===========================================================================
-# Uses the FEMA NRI density (people per km2) that enters every final model, on the
-# time-matched temperature site-days used for inference.
-dg <- prep(DF, "temp")
-lm_d <- lm(y ~ grade + dens_nri_k, dg)
-gv <- car::vif(lm_d); A <- stage_a_holc(dg); e <- merge(A$eff, sites, by = "site", sort = FALSE)
+# Site-level diagnostics across the 15 monitoring locations (one row per site), using
+# the FEMA NRI density (people per km2) that enters every final model. The change in
+# the Grade D versus Not Graded temperature difference uses the site-level model fitted
+# to the time-matched temperature site-days, with and without density.
+sl <- copy(sites)[, grade := factor(as.character(housing_grade), levels = GRADES4)]
+gv <- car::vif(lm(svi10 ~ grade + dens_nri_k, sl))                     # GVIF depends only on the predictors
+dg <- prep(DF, "temp"); A <- stage_a_holc(dg); e <- merge(A$eff, sites, by = "site", sort = FALSE)
+e[, grade := factor(as.character(housing_grade), levels = GRADES4)]
 d_vs_ng <- function(f) coef(rma.mv(yi = alpha, V = A$V, mods = f, random = ~ 1 | site, data = e, test = "t", dfs = "contain"))["gradeD"]
-fwrite(data.table(dg[, .(mean_density_km2 = mean(dens_nri)), by = grade][order(grade)],
-                  r2_grade_density = summary(lm(dens_nri ~ grade, dg))$r.squared,
-                  scaled_gvif_grade = gv["grade", "GVIF^(1/(2*Df))"],
-                  temp_D_vs_NG_adjusted = d_vs_ng(~ grade + dens_nri_k), temp_D_vs_NG_unadjusted = d_vs_ng(~ grade),
-                  site_days = nrow(dg)), paste0(OUT_DIR, "diagnostics_density_grade.csv"))
+fwrite(data.table(sl[, .(n_sites = .N, mean_density_km2 = mean(dens_nri), min_density_km2 = min(dens_nri), max_density_km2 = max(dens_nri)), by = grade][order(grade)],
+                  r2_grade_density_sites = summary(lm(dens_nri ~ grade, sl))$r.squared,
+                  scaled_gvif_grade_sites = gv["grade", "GVIF^(1/(2*Df))"],
+                  temp_D_vs_NG_adjusted = d_vs_ng(~ grade + dens_nri_k), temp_D_vs_NG_unadjusted = d_vs_ng(~ grade)),
+       paste0(OUT_DIR, "diagnostics_density_grade.csv"))
