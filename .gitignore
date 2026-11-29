@@ -31,10 +31,12 @@ Thumbs.db
 *.elf
 build/
 
-# Revised analysis (revision_erl/): keep inputs, scripts and the outputs/figures they produce
-!revision_erl/figures_final/*.png
-!revision_erl/figures_final/*.pdf
-revision_erl/inputs/Cal_Stations/
-revision_erl/logs/
-revision_erl/inputs/general_correction_coefficients.rds
-revision_erl/inputs/bmore_hourly_avg_filtered_backup_est.csv.gz
+# Analysis workflow (analysis/): track scripts, result tables, figures and the tables document;
+# restricted paths, the private site key and intermediate data stay local
+!analysis/figures/
+!analysis/figures/**/*.png
+!analysis/figures/**/*.pdf
+analysis/config.R
+analysis/outputs/intermediate/
+site_key*.csv
+__pycache__/

@@ -6,9 +6,9 @@
 
 Code accompanying:
 
-> Neftaliem, L., Rich, R. L., LaGorga, L., Mady, R., Vishwanath, L. R., Smith, T., Jackson, R. B., Field, C. B., Brown Jr., D., Lucchese, V. M., & Cawood, A. **Particulate matter, temperature, social vulnerability and historical redlining across Baltimore neighborhoods: a community-partnered low-cost sensor network.** *Manuscript under review.*
+> Neftaliem, L., Rich, R. L., LaGorga, L., Mady, R., Vishwanath, L. R., Smith, T., Jackson, R. B., Field, C. B., Brown Jr., D., Lucchese, V. M., & Cawood, A. **Pollution inequity and social vulnerability in Baltimore, Maryland.** *Manuscript under review.*
 
-**Reproducing the revised manuscript:** the revised analysis lives in [`revision_erl/`](revision_erl/). Run `bash revision_erl/run_all.sh` to rebuild every number, table and figure in the revised manuscript and Supplementary Information; [`revision_erl/README.md`](revision_erl/README.md) maps each figure and table to the script that makes it. The code in `code/` is the analysis as originally submitted and is kept unchanged.
+**Reproducing the manuscript:** the analysis lives in [`analysis/`](analysis/). `Rscript analysis/run_all.R figures` rebuilds Figures 3-5, Supplementary Figures 1, 2 and 6-9 and Supplementary Data Tables 3-11 from the archived outputs; `Rscript analysis/run_all.R` reruns the full workflow from the original inputs, which are available to authorized researchers (see [`analysis/README.md`](analysis/README.md), which also maps each figure and table to its script). The code in `code/` is the analysis as originally submitted and still produces Figures 1 and 2 and Supplementary Figures 3-5.
 
 This repository contains the analysis code and Arduino firmware used to deploy and analyze a network of low-cost particulate matter (PM<sub>2.5</sub>/PM<sub>10</sub>) and temperature sensors across Baltimore, Maryland, and to relate exposure patterns to social vulnerability and historical redlining (HOLC grades).
 
@@ -21,8 +21,10 @@ To learn more about each pollutant and their effects, [visit the project website
 ## Repository structure
 
 ```
-revision_erl/                           # Revised analysis (2026 revision): scripts, inputs,
-                                         # run_all.sh, and a figure/table map in its README
+analysis/                               # Manuscript workflow: calibration, site-day data, SVI and HOLC
+                                         # models, figures and supplementary tables (see analysis/README.md)
+  outputs/                              # Result tables and anonymized figure data (Site 1-15)
+  figures/, tables/                     # Manuscript and supplementary figures; Supplementary Data Tables 3-11
 
 code/
   bmore_paper_analysis_share.Rmd        # Main analysis: data ingestion, calibration,
