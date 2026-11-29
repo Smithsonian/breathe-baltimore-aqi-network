@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,5,0.622334442692333,4,9,0.658156674769441,,,,
+SVI x period,pm10,season,5,3.41508418343325,4,9,0.0582219525737836,,,,
+HOLC omnibus within period,temp,season,,1.55576489844357,3,8,0.273984722511389,Fall 2025,13,435,1
+HOLC omnibus within period,temp,season,,1.41892205671841,3,9,0.30004383091982,Spring 2025,14,668,1
+HOLC omnibus within period,temp,season,,5.26060239023685,3,10,0.0195347952122445,Summer 2025,15,710,0.0976739760612225
+HOLC omnibus within period,temp,season,,1.00182115941257,3,3,0.499420834411057,Winter 2024-25,8,278,1
+HOLC omnibus within period,temp,season,,0.573577183236411,3,7,0.65027355969885,Winter 2025-26,12,164,1
+HOLC grade x period,temp,season,5,0.942443400407531,12,10,0.545516531255331,,,,
+HOLC omnibus within period,pm25,season,,0.536658530561338,3,8,0.67016554701107,Fall 2025,13,429,1
+HOLC omnibus within period,pm25,season,,2.23067833592426,3,9,0.153956258095724,Spring 2025,14,668,0.769781290478622
+HOLC omnibus within period,pm25,season,,0.342835595798356,3,10,0.795059122264426,Summer 2025,15,703,1
+HOLC omnibus within period,pm25,season,,0.642787363992234,3,3,0.637329801341219,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm25,season,,0.397587404218899,3,7,0.759085041581333,Winter 2025-26,12,164,1
+HOLC grade x period,pm25,season,5,0.467010244572654,12,10,0.893860535654983,,,,
+HOLC omnibus within period,pm10,season,,1.1425184949912,3,8,0.389010770060676,Fall 2025,13,429,1
+HOLC omnibus within period,pm10,season,,0.302261487296958,3,9,0.823141807709955,Spring 2025,14,668,1
+HOLC omnibus within period,pm10,season,,1.13814286687674,3,10,0.38021536857105,Summer 2025,15,703,1
+HOLC omnibus within period,pm10,season,,3.93688682984848,3,3,0.144989040376852,Winter 2024-25,8,278,0.724945201884259
+HOLC omnibus within period,pm10,season,,1.00950401048459,3,7,0.4434449887867,Winter 2025-26,12,164,1
+HOLC grade x period,pm10,season,5,1.92441640313068,12,10,0.15403072340159,,,,

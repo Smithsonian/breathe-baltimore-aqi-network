@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,5,3.43077852250551,4,9,0.0575780908776028,,,,
+SVI x period,pm10,season,5,3.37186888245116,4,9,0.0600402043167984,,,,
+HOLC omnibus within period,temp,season,,1.55576489844357,3,8,0.273984722511389,Fall 2025,13,435,1
+HOLC omnibus within period,temp,season,,1.41892205671841,3,9,0.30004383091982,Spring 2025,14,668,1
+HOLC omnibus within period,temp,season,,5.26060239023685,3,10,0.0195347952122445,Summer 2025,15,710,0.0976739760612225
+HOLC omnibus within period,temp,season,,1.00182115941257,3,3,0.499420834411057,Winter 2024-25,8,278,1
+HOLC omnibus within period,temp,season,,0.573577183236411,3,7,0.65027355969885,Winter 2025-26,12,164,1
+HOLC grade x period,temp,season,5,0.942443400407531,12,10,0.545516531255331,,,,
+HOLC omnibus within period,pm25,season,,0.484498712498459,3,8,0.702308361690315,Fall 2025,13,429,1
+HOLC omnibus within period,pm25,season,,0.649243078657549,3,9,0.602988369461528,Spring 2025,14,668,1
+HOLC omnibus within period,pm25,season,,0.524712986644176,3,10,0.675090325319056,Summer 2025,15,701,1
+HOLC omnibus within period,pm25,season,,6.11382614486206,3,3,0.0855998906183221,Winter 2024-25,8,278,0.427999453091611
+HOLC omnibus within period,pm25,season,,0.344840164574398,3,7,0.794193515417406,Winter 2025-26,12,164,1
+HOLC grade x period,pm25,season,5,2.82755804305293,12,10,0.0546880049361437,,,,
+HOLC omnibus within period,pm10,season,,1.01785736109971,3,8,0.434157057492443,Fall 2025,13,429,1
+HOLC omnibus within period,pm10,season,,0.279675280329361,3,9,0.838802549063632,Spring 2025,14,668,1
+HOLC omnibus within period,pm10,season,,0.569059804021257,3,10,0.647921030314968,Summer 2025,15,701,1
+HOLC omnibus within period,pm10,season,,2.34355966899759,3,3,0.25124552146584,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm10,season,,0.941250646732898,3,7,0.470329583231553,Winter 2025-26,12,164,1
+HOLC grade x period,pm10,season,5,1.34416836807009,12,10,0.324210831031861,,,,

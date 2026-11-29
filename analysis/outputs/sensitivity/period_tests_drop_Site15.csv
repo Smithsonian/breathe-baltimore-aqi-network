@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,5,0.519502816118179,4,9,0.724102096159026,,,,
+SVI x period,pm10,season,5,3.34737585342507,4,9,0.0611010940721625,,,,
+HOLC omnibus within period,temp,season,,1.48650155384551,3,7,0.298988033839666,Fall 2025,12,434,1
+HOLC omnibus within period,temp,season,,1.46346317218562,3,9,0.288662301722952,Spring 2025,14,668,1
+HOLC omnibus within period,temp,season,,4.86395521004034,3,9,0.0280432117611947,Summer 2025,14,706,0.140216058805973
+HOLC omnibus within period,temp,season,,1.04914498805878,3,3,0.484733305000112,Winter 2024-25,8,278,1
+HOLC omnibus within period,temp,season,,0.575513704191095,3,7,0.649157180510709,Winter 2025-26,12,164,1
+HOLC grade x period,temp,season,5,0.937152357029168,12,10,0.549122546991775,,,,
+HOLC omnibus within period,pm25,season,,1.29237445727155,3,7,0.349676703660446,Fall 2025,12,428,1
+HOLC omnibus within period,pm25,season,,1.64020399411566,3,9,0.248178098853934,Spring 2025,14,668,0.992712395415734
+HOLC omnibus within period,pm25,season,,1.97654645912023,3,9,0.18811316492222,Summer 2025,14,697,0.940565824611101
+HOLC omnibus within period,pm25,season,,0.555994240626621,3,3,0.679164270512497,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm25,season,,0.405673965882241,3,7,0.753789314115326,Winter 2025-26,12,164,1
+HOLC grade x period,pm25,season,5,0.430235907317201,12,10,0.915865888672909,,,,
+HOLC omnibus within period,pm10,season,,1.04328598261279,3,7,0.430801983010456,Fall 2025,12,428,1
+HOLC omnibus within period,pm10,season,,0.269303458382347,3,9,0.84600171489009,Spring 2025,14,668,1
+HOLC omnibus within period,pm10,season,,0.688281020578385,3,9,0.58160646738418,Summer 2025,14,697,1
+HOLC omnibus within period,pm10,season,,2.35798681914024,3,3,0.249748274853405,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm10,season,,0.964107277123428,3,7,0.46112175996214,Winter 2025-26,12,164,1
+HOLC grade x period,pm10,season,5,1.37281724846872,12,10,0.312243097269385,,,,
