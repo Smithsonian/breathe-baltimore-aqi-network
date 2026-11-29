@@ -2,7 +2,8 @@
 #' MANUSCRIPT AND SUPPLEMENTARY FIGURES (Figs. 3-5, Supplementary Figs. 1, 2, 6-9)
 #' Reads only analysis/outputs/, so figures can be regenerated from the archived
 #' outputs without the restricted inputs. Figures 1 and 2 and Supplementary
-#' Figures 3-5 are unchanged from the original analysis (code/).
+#' Figure 3 are unchanged from the original analysis (code/); Supplementary
+#' Figures 4 and 5 are drawn by 07_purpleair_context.R.
 #' Style follows bmore_paper_analysis.Rmd (svi_coef_timeline, raincloud_plot and
 #' daily_aqi_timeline chunks): theme_minimal / theme_classic at base size 14,
 #' #7678ed / #f7b801 for positive / negative associations and the HOLC colors.
