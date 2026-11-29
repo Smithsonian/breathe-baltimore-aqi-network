@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,5,0.620109800666288,4,9,0.659541737097823,,,,
+SVI x period,pm10,season,5,2.75201263478647,4,9,0.0954391204853029,,,,
+HOLC omnibus within period,temp,season,,1.55576489844357,3,8,0.273984722511389,Fall 2025,13,435,1
+HOLC omnibus within period,temp,season,,1.41892205671841,3,9,0.30004383091982,Spring 2025,14,668,1
+HOLC omnibus within period,temp,season,,5.26060239023685,3,10,0.0195347952122445,Summer 2025,15,710,0.0976739760612225
+HOLC omnibus within period,temp,season,,1.00182115941257,3,3,0.499420834411057,Winter 2024-25,8,278,1
+HOLC omnibus within period,temp,season,,0.573577183236411,3,7,0.65027355969885,Winter 2025-26,12,164,1
+HOLC grade x period,temp,season,5,0.942443400407531,12,10,0.545516531255331,,,,
+HOLC omnibus within period,pm25,season,,0.699923717949423,3,8,0.577997056720055,Fall 2025,13,416,1
+HOLC omnibus within period,pm25,season,,2.19573790737755,3,9,0.158185555241727,Spring 2025,14,668,0.790927776208633
+HOLC omnibus within period,pm25,season,,0.559015090013136,3,10,0.653994422975149,Summer 2025,15,662,1
+HOLC omnibus within period,pm25,season,,0.61814694258801,3,3,0.648824403192172,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm25,season,,0.394928557905396,3,6,0.761592704675033,Winter 2025-26,11,162,1
+HOLC grade x period,pm25,season,5,0.385296628605053,12,10,0.939681336173727,,,,
+HOLC omnibus within period,pm10,season,,1.08381285806387,3,8,0.409567697131359,Fall 2025,13,416,1
+HOLC omnibus within period,pm10,season,,0.324877941973574,3,9,0.807517132012232,Spring 2025,14,668,1
+HOLC omnibus within period,pm10,season,,0.15464357183458,3,10,0.924309165469938,Summer 2025,15,662,1
+HOLC omnibus within period,pm10,season,,1.16176220810366,3,3,0.452406960292853,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm10,season,,0.443932139104498,3,6,0.730336437726105,Winter 2025-26,11,162,1
+HOLC grade x period,pm10,season,5,1.13440957603588,12,10,0.42678781744365,,,,

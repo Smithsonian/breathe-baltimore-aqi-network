@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,4,0.49522726178981,3,9,0.694519633536313,,,,
+SVI x period,pm10,season,4,3.30962618627387,3,9,0.071139315755011,,,,
+HOLC omnibus within period,temp,season,,3.38874539336269,3,7,0.0831912830347458,Fall 2025,12,413,0.332765132138983
+HOLC omnibus within period,temp,season,,1.52182081022168,3,8,0.28175502529082,Spring 2025,13,585,0.845265075872459
+HOLC omnibus within period,temp,season,,8.87060875770968,3,9,0.00472358629514331,Summer 2025,14,650,0.0236179314757166
+HOLC omnibus within period,temp,season,,0.87715884447746,3,2,0.571727636355358,Winter 2024-25,7,277,1
+HOLC omnibus within period,temp,season,,0.422597969445788,3,6,0.743818235000526,Winter 2025-26,11,149,1
+HOLC grade x period,temp,season,5,1.02849097714661,12,10,0.489326374959428,,,,
+HOLC omnibus within period,pm25,season,,2.72746760109685,3,7,0.123850001380995,Fall 2025,12,407,0.619250006904974
+HOLC omnibus within period,pm25,season,,1.0017430972994,3,8,0.440415977369011,Spring 2025,13,585,1
+HOLC omnibus within period,pm25,season,,1.37645659764654,3,9,0.311380002459025,Summer 2025,14,641,1
+HOLC omnibus within period,pm25,season,,0.201443341056133,3,2,0.888219195883599,Winter 2024-25,7,277,1
+HOLC omnibus within period,pm25,season,,0.370366395830116,3,6,0.777626314794912,Winter 2025-26,11,149,1
+HOLC grade x period,pm25,season,5,0.768021977051295,12,10,0.672100472163751,,,,
+HOLC omnibus within period,pm10,season,,0.575329672501964,3,7,0.649263193440398,Fall 2025,12,407,1
+HOLC omnibus within period,pm10,season,,0.36503505014378,3,8,0.780289250376838,Spring 2025,13,585,1
+HOLC omnibus within period,pm10,season,,0.299172764232686,3,9,0.825280976513136,Summer 2025,14,641,1
+HOLC omnibus within period,pm10,season,,2.28904884781733,3,2,0.318464246426183,Winter 2024-25,7,277,1
+HOLC omnibus within period,pm10,season,,0.974488552404007,3,6,0.464394157897492,Winter 2025-26,11,149,1
+HOLC grade x period,pm10,season,5,0.941557654005322,12,10,0.546119020116376,,,,

@@ -1,0 +1,7 @@
+method,check,n,RMSE,bias,r,slope_pm_per_degC
+Uncalibrated,"hourly agreement, independent units, training excludes their co-location periods",558,12.9352511506222,8.34193030041163,0.58093370849155,
+Linear,"hourly agreement, independent units, training excludes their co-location periods",558,3.16075870324621,1.18687395842797,0.556730271276144,
+Random Forest,"hourly agreement, independent units, training excludes their co-location periods",558,2.78730331501821,1.23855154546191,0.761526652456158,
+Uncalibrated,15 site means vs site temperature anomaly,15,,,-0.0618890828852385,-0.193041076392064
+Linear,15 site means vs site temperature anomaly,15,,,0.123767323240751,0.052881200401421
+Random Forest,15 site means vs site temperature anomaly,15,,,0.739146875541187,0.558833429421345

@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,5,0.610874493032198,4,9,0.665313031884266,,,,
+SVI x period,pm10,season,5,2.80528488578665,4,9,0.0915544964322565,,,,
+HOLC omnibus within period,temp,season,,2.05884409017574,3,7,0.194305744535614,Fall 2025,12,369,0.777222978142456
+HOLC omnibus within period,temp,season,,1.95074011069112,3,8,0.20007906373253,Spring 2025,13,647,0.777222978142456
+HOLC omnibus within period,temp,season,,5.8773002221674,3,9,0.0166732178702247,Summer 2025,14,656,0.0833660893511236
+HOLC omnibus within period,temp,season,,0.866786231295794,3,3,0.545390568411561,Winter 2024-25,8,278,1
+HOLC omnibus within period,temp,season,,0.629117167157026,3,6,0.622375858419491,Winter 2025-26,11,159,1
+HOLC grade x period,temp,season,5,1.31467024993005,12,10,0.337019774202921,,,,
+HOLC omnibus within period,pm25,season,,0.817099193428833,3,7,0.524156968155441,Fall 2025,12,363,1
+HOLC omnibus within period,pm25,season,,1.44085579788933,3,8,0.301373751461555,Spring 2025,13,647,1
+HOLC omnibus within period,pm25,season,,1.36173008277816,3,9,0.315425858678746,Summer 2025,14,647,1
+HOLC omnibus within period,pm25,season,,0.583152147926886,3,3,0.665666053674023,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm25,season,,0.583755900739486,3,6,0.647266108379775,Winter 2025-26,11,159,1
+HOLC grade x period,pm25,season,5,0.495263909043847,12,10,0.875644099252091,,,,
+HOLC omnibus within period,pm10,season,,0.967922012667778,3,7,0.459605321601537,Fall 2025,12,363,1
+HOLC omnibus within period,pm10,season,,0.346765857385774,3,8,0.792658182788891,Spring 2025,13,647,1
+HOLC omnibus within period,pm10,season,,0.727599717381245,3,9,0.560816861606086,Summer 2025,14,647,1
+HOLC omnibus within period,pm10,season,,2.21251660755254,3,3,0.265550917091664,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm10,season,,0.413598283661893,3,6,0.749564566841277,Winter 2025-26,11,159,1
+HOLC grade x period,pm10,season,5,1.17073387509824,12,10,0.407042268603568,,,,

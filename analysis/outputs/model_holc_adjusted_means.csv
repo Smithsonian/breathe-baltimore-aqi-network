@@ -1,0 +1,13 @@
+grade,adj_mean,se,method,outcome
+Not Graded,-0.935539675958462,2.14915702165471,date-adjusted mean at mean density (network mean + site-effect model),temp
+C,-0.285551891824214,2.14693423320196,date-adjusted mean at mean density (network mean + site-effect model),temp
+D,0.295799208647323,2.15747784144669,date-adjusted mean at mean density (network mean + site-effect model),temp
+IC,-0.528082149109953,2.15688877060417,date-adjusted mean at mean density (network mean + site-effect model),temp
+Not Graded,-0.261128680938029,2.71579619045157,date-adjusted mean at mean density (network mean + site-effect model),pm25
+C,0.32479395024384,2.71598644811549,date-adjusted mean at mean density (network mean + site-effect model),pm25
+D,0.607673177465593,2.7177125238691,date-adjusted mean at mean density (network mean + site-effect model),pm25
+IC,-0.150749006635034,2.7180714101335,date-adjusted mean at mean density (network mean + site-effect model),pm25
+Not Graded,1.52970363448976,15.412941842529,date-adjusted mean at mean density (network mean + site-effect model),pm10
+C,2.8723142743255,15.4127944506878,date-adjusted mean at mean density (network mean + site-effect model),pm10
+D,1.31405574425589,15.4295547824128,date-adjusted mean at mean density (network mean + site-effect model),pm10
+IC,2.68858402093402,15.4308161894597,date-adjusted mean at mean density (network mean + site-effect model),pm10

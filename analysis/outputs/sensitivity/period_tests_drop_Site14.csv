@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,4,0.29908537099999,3,9,0.825341517427194,,,,
+SVI x period,pm10,season,4,2.71301906061151,3,9,0.107401749643348,,,,
+HOLC omnibus within period,temp,season,,1.31474374988161,3,7,0.343329479642364,Fall 2025,12,398,1
+HOLC omnibus within period,temp,season,,0.79271641954591,3,8,0.531347975621465,Spring 2025,13,641,1
+HOLC omnibus within period,temp,season,,4.34376273213705,3,9,0.0375321730592759,Summer 2025,14,685,0.18766086529638
+HOLC omnibus within period,temp,season,,0.656541983622084,3,2,0.650496718737529,Winter 2024-25,7,277,1
+HOLC omnibus within period,temp,season,,0.623331972911775,3,6,0.625493664215446,Winter 2025-26,11,163,1
+HOLC grade x period,temp,season,5,0.856868804989728,12,10,0.605798213108379,,,,
+HOLC omnibus within period,pm25,season,,0.991620984534786,3,7,0.450312783873654,Fall 2025,12,392,1
+HOLC omnibus within period,pm25,season,,1.1884712773543,3,8,0.373745640952403,Spring 2025,13,641,1
+HOLC omnibus within period,pm25,season,,1.54114131005165,3,9,0.269988852206542,Summer 2025,14,677,1
+HOLC omnibus within period,pm25,season,,0.492996637896394,3,2,0.722816059879235,Winter 2024-25,7,277,1
+HOLC omnibus within period,pm25,season,,0.654564896297185,3,6,0.608856833987387,Winter 2025-26,11,163,1
+HOLC grade x period,pm25,season,5,1.24688846988102,12,10,0.368398177844146,,,,
+HOLC omnibus within period,pm10,season,,1.20565650677323,3,7,0.375660739472721,Fall 2025,12,392,1
+HOLC omnibus within period,pm10,season,,0.623669078347047,3,8,0.619429442182111,Spring 2025,13,641,1
+HOLC omnibus within period,pm10,season,,0.603111748342393,3,9,0.629211512460305,Summer 2025,14,677,1
+HOLC omnibus within period,pm10,season,,3.97878156938109,3,2,0.207345903192703,Winter 2024-25,7,277,1
+HOLC omnibus within period,pm10,season,,0.978640672045291,3,6,0.462803557646854,Winter 2025-26,11,163,1
+HOLC grade x period,pm10,season,5,1.3303631493478,12,10,0.330143156088498,,,,

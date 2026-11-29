@@ -1,0 +1,68 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,note,p_holm
+SVI x period,pm25,season,5,0.520381657893665,4,9,0.723523730289246,,,,,
+SVI x period,pm25,month,10,0.267118576907424,9,9,0.968839028969839,,,,,
+SVI x period,pm10,season,5,3.37186888245116,4,9,0.0600402043167984,,,,,
+SVI x period,pm10,month,10,0.701960669277219,9,9,0.696725354542503,,,,,
+HOLC omnibus within period,temp,season,,1.55576489844357,3,8,0.273984722511389,Fall 2025,13,435,,1
+HOLC omnibus within period,temp,season,,1.41892205671841,3,9,0.30004383091982,Spring 2025,14,668,,1
+HOLC omnibus within period,temp,season,,5.26060239023685,3,10,0.0195347952122445,Summer 2025,15,710,,0.0976739760612225
+HOLC omnibus within period,temp,season,,1.00182115941257,3,3,0.499420834411057,Winter 2024-25,8,278,,1
+HOLC omnibus within period,temp,season,,0.573577183236411,3,7,0.65027355969885,Winter 2025-26,12,164,,1
+HOLC grade x period,temp,season,5,0.942443400407531,12,10,0.545516531255331,,,,,
+HOLC omnibus within period,temp,month,,,3,0,,2024-12,5,73,,
+HOLC omnibus within period,temp,month,,1.27528486586025,3,2,0.467826519319321,2025-02,7,107,,1
+HOLC omnibus within period,temp,month,,2.36302100098049,3,5,0.187765705463998,2025-03,10,178,,1
+HOLC omnibus within period,temp,month,,2.5428100180397,3,7,0.139523121367861,2025-04,12,215,,1
+HOLC omnibus within period,temp,month,,2.14833405002614,3,9,0.164147056451338,2025-05,14,275,,1
+HOLC omnibus within period,temp,month,,1.00802201443634,3,10,0.429108297752403,2025-06,15,254,,1
+HOLC omnibus within period,temp,month,,4.49123825190913,3,8,0.0396822119493738,2025-07,13,214,,0.476186543392485
+HOLC omnibus within period,temp,month,,1.59342574551836,3,8,0.265661063169278,2025-08,13,242,,1
+HOLC omnibus within period,temp,month,,1.10476130663005,3,7,0.408863992333566,2025-09,12,175,,1
+HOLC omnibus within period,temp,month,,0.662135187475164,3,4,0.617284974845441,2025-10,9,169,,1
+HOLC omnibus within period,temp,month,,4.25383631181984,3,4,0.0978654608351241,2025-11,9,91,,1
+HOLC omnibus within period,temp,month,,0.261057345609498,3,4,0.850637254045198,2025-12,9,28,,1
+HOLC omnibus within period,temp,month,,0.210077811934698,3,2,0.882710072253637,2026-01,7,39,,1
+HOLC omnibus within period,temp,month,,,3,0,,2026-02,5,97,,
+HOLC grade x period,temp,month,14,,,,,,,,not estimated: 39 numerator df exceed the 10 site-level df,
+HOLC omnibus within period,pm25,season,,1.22250228438937,3,8,0.362887033735847,Fall 2025,13,429,,1
+HOLC omnibus within period,pm25,season,,1.4824691089192,3,9,0.283958416547838,Spring 2025,14,668,,1
+HOLC omnibus within period,pm25,season,,1.64332772956264,3,10,0.241296473490288,Summer 2025,15,701,,1
+HOLC omnibus within period,pm25,season,,0.568567900548688,3,3,0.672867714418835,Winter 2024-25,8,278,,1
+HOLC omnibus within period,pm25,season,,0.400856883181292,3,7,0.756940920300166,Winter 2025-26,12,164,,1
+HOLC grade x period,pm25,season,5,0.439605693778626,12,10,0.910458877309936,,,,,
+HOLC omnibus within period,pm25,month,,,3,0,,2024-12,5,73,,
+HOLC omnibus within period,pm25,month,,1.67415584710849,3,2,0.39515917472302,2025-02,7,107,,1
+HOLC omnibus within period,pm25,month,,2.80745095964652,3,5,0.147602025750009,2025-03,10,178,,1
+HOLC omnibus within period,pm25,month,,1.10607469088214,3,7,0.408409883358757,2025-04,12,215,,1
+HOLC omnibus within period,pm25,month,,0.409011001990215,3,9,0.750434840540291,2025-05,14,275,,1
+HOLC omnibus within period,pm25,month,,0.375119327621153,3,10,0.772934594411882,2025-06,15,249,,1
+HOLC omnibus within period,pm25,month,,0.778035432361404,3,8,0.538458685563677,2025-07,13,213,,1
+HOLC omnibus within period,pm25,month,,0.656221558533685,3,8,0.601395761749617,2025-08,13,239,,1
+HOLC omnibus within period,pm25,month,,1.75142134475472,3,7,0.243548511758374,2025-09,12,175,,1
+HOLC omnibus within period,pm25,month,,0.733441530143703,3,4,0.58402670558627,2025-10,9,164,,1
+HOLC omnibus within period,pm25,month,,4.07415378508648,3,3,0.139409545541177,2025-11,8,90,,1
+HOLC omnibus within period,pm25,month,,3.7428649875909,3,4,0.117408408269652,2025-12,9,28,,1
+HOLC omnibus within period,pm25,month,,1.24917304211095,3,2,0.473503911146278,2026-01,7,39,,1
+HOLC omnibus within period,pm25,month,,,3,0,,2026-02,5,97,,
+HOLC grade x period,pm25,month,14,,,,,,,,not estimated: 39 numerator df exceed the 10 site-level df,
+HOLC omnibus within period,pm10,season,,1.01785736109971,3,8,0.434157057492443,Fall 2025,13,429,,1
+HOLC omnibus within period,pm10,season,,0.279675280329361,3,9,0.838802549063632,Spring 2025,14,668,,1
+HOLC omnibus within period,pm10,season,,0.569059804021257,3,10,0.647921030314968,Summer 2025,15,701,,1
+HOLC omnibus within period,pm10,season,,2.34355966899759,3,3,0.25124552146584,Winter 2024-25,8,278,,1
+HOLC omnibus within period,pm10,season,,0.941250646732898,3,7,0.470329583231553,Winter 2025-26,12,164,,1
+HOLC grade x period,pm10,season,5,1.34416836807009,12,10,0.324210831031861,,,,,
+HOLC omnibus within period,pm10,month,,,3,0,,2024-12,5,73,,
+HOLC omnibus within period,pm10,month,,1.94847032877802,3,2,0.356869615325006,2025-02,7,107,,1
+HOLC omnibus within period,pm10,month,,1.37369735846852,3,5,0.351991700939584,2025-03,10,178,,1
+HOLC omnibus within period,pm10,month,,0.525889957310204,3,7,0.678340690991533,2025-04,12,215,,1
+HOLC omnibus within period,pm10,month,,0.156348852736484,3,9,0.922955074639666,2025-05,14,275,,1
+HOLC omnibus within period,pm10,month,,3.68423347449157,3,10,0.0508044170028481,2025-06,15,249,,0.609653004034177
+HOLC omnibus within period,pm10,month,,2.21773525015405,3,8,0.163604089161421,2025-07,13,213,,1
+HOLC omnibus within period,pm10,month,,0.398534798365638,3,8,0.757876376527262,2025-08,13,239,,1
+HOLC omnibus within period,pm10,month,,1.2733838421072,3,7,0.355176897418893,2025-09,12,175,,1
+HOLC omnibus within period,pm10,month,,0.166100480780474,3,4,0.913952973528184,2025-10,9,164,,1
+HOLC omnibus within period,pm10,month,,1.44086477806653,3,3,0.385643125179231,2025-11,8,90,,1
+HOLC omnibus within period,pm10,month,,0.591213860422481,3,4,0.652795733437516,2025-12,9,28,,1
+HOLC omnibus within period,pm10,month,,2.6622143434424,3,2,0.284817101665104,2026-01,7,39,,1
+HOLC omnibus within period,pm10,month,,,3,0,,2026-02,5,97,,
+HOLC grade x period,pm10,month,14,,,,,,,,not estimated: 39 numerator df exceed the 10 site-level df,

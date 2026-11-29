@@ -1,0 +1,21 @@
+analysis,outcome,period_type,n_periods,F,df1,df2,p,period,n_sites,site_days,p_holm
+SVI x period,pm25,season,5,0.519170346431316,4,9,0.724320950503532,,,,
+SVI x period,pm10,season,5,2.58901762133034,4,9,0.108609234146471,,,,
+HOLC omnibus within period,temp,season,,0.967185278650819,3,8,0.454183329083622,Fall 2025,13,435,1
+HOLC omnibus within period,temp,season,,5.37931030266862,3,8,0.0254376509864874,Spring 2025,13,651,0.127188254932437
+HOLC omnibus within period,temp,season,,4.5524940184856,3,9,0.0333164201543148,Summer 2025,14,703,0.133265680617259
+HOLC omnibus within period,temp,season,,0.920585482279704,3,3,0.526316163674958,Winter 2024-25,8,278,1
+HOLC omnibus within period,temp,season,,0.533419289015752,3,7,0.673836015531819,Winter 2025-26,12,164,1
+HOLC grade x period,temp,season,5,0.945673956322346,12,10,0.543323116267385,,,,
+HOLC omnibus within period,pm25,season,,1.17404189137153,3,8,0.378463165110303,Fall 2025,13,429,1
+HOLC omnibus within period,pm25,season,,1.29511097624838,3,8,0.340923735749344,Spring 2025,13,651,1
+HOLC omnibus within period,pm25,season,,1.44593053513045,3,9,0.293081751726275,Summer 2025,14,696,1
+HOLC omnibus within period,pm25,season,,0.571083176859553,3,3,0.67161790819003,Winter 2024-25,8,278,1
+HOLC omnibus within period,pm25,season,,0.399489614088176,3,7,0.757837081574627,Winter 2025-26,12,164,1
+HOLC grade x period,pm25,season,5,0.443007171027677,12,10,0.90846100077514,,,,
+HOLC omnibus within period,pm10,season,,1.19380945677517,3,8,0.372017664101319,Fall 2025,13,429,1
+HOLC omnibus within period,pm10,season,,0.891078764245448,3,8,0.486224498124185,Spring 2025,13,651,1
+HOLC omnibus within period,pm10,season,,0.509869319652771,3,9,0.685337996003333,Summer 2025,14,696,1
+HOLC omnibus within period,pm10,season,,5.62739378890672,3,3,0.0948694193138828,Winter 2024-25,8,278,0.474347096569414
+HOLC omnibus within period,pm10,season,,1.157785000302,3,7,0.390997253333394,Winter 2025-26,12,164,1
+HOLC grade x period,pm10,season,5,1.51786779192487,12,10,0.258300022087699,,,,
