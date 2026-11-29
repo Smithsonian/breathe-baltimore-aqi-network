@@ -12,6 +12,7 @@ Scripts in this folder reproduce the analyses, figures and supplementary tables 
 | `03_models.R` | Two-stage site-level models: full-period, seasonal and monthly SVI associations; HOLC differences for PM2.5, PM10 and temperature; Holm adjustments; leave-one-site-out, calibration, QC and zoning sensitivity analyses; sequential HOLC comparison and read-failure check | `model_*.csv`, `sensitivity/` |
 | `04_results_tables.R` | Comprehensive results table, sensitivity summaries, model rank and leverage, AQI categories, calibration and network summaries | `results_comprehensive.csv`, `sensitivity_*.csv`, `aqi_*.csv` |
 | `05_figures.R` | Figures 3-5 and Supplementary Figures 1, 2 and 6-9 (reads only `analysis/outputs/`) | `analysis/figures/` |
+| `07_purpleair_context.R` | Supplementary Figures 4 and 5 (PurpleAir Grade A and B sensors as context; needs the PurpleAir files in `DATA_DIR/purple_air_data`, not tracked) | `analysis/figures/supplementary/`, `analysis/outputs/purpleair_context_*.csv` |
 | `06_tables_docx.py` | Supplementary Data Tables 3-11 as an editable Word file | `analysis/tables/manuscript_tables.docx` |
 | `model_functions.R` | Stage A / Stage B model functions shared by 03 and 04 | – |
 | `run_all.R` | Runs the workflow in order and records `sessionInfo.txt` | – |
@@ -28,7 +29,8 @@ PM2.5 is calibrated with the Random Forest (primary); linear calibration and unc
 | Fig. 5 (HOLC temperature and seasonal differences) | `05_figures.R` ← `figdata_site_days.csv`, `model_periods.csv` |
 | Supp. Fig. 1 (calibration validation) | `05_figures.R` ← `figdata_calibration_validation_hours.csv`, `figdata_site_days_time_matched.csv` |
 | Supp. Fig. 2 (daily concentrations) | `05_figures.R` ← `figdata_site_days.csv`, `figdata_colocation_windows.csv` |
-| Supp. Figs. 3-5 (PurpleAir comparisons) | unchanged; `code/bmore_paper_analysis_share.Rmd` |
+| Supp. Fig. 3 (site map) | unchanged; `code/bmore_paper_analysis_share.Rmd` |
+| Supp. Figs. 4, 5 (PurpleAir context) | `07_purpleair_context.R` ← `figdata_site_days.csv` and the archived PurpleAir daily files (uncorrected PM2.5; internal sensor temperature) |
 | Supp. Fig. 6 (sensor QC) | `05_figures.R` ← `figdata_qc_*.csv` |
 | Supp. Fig. 7 (coverage) | `05_figures.R` ← `figdata_site_days_time_matched.csv` |
 | Supp. Figs. 8, 9 (sensitivity, leave-one-site-out) | `05_figures.R` ← `sensitivity_overall.csv`, `sensitivity_seasonal.csv` |
